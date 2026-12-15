@@ -9,6 +9,12 @@ Browse Telegram Desktop exports offline on Windows and Android. Search messages,
 | Windows | [`windows/`](windows/) | C# and WPF desktop app with a streaming importer and local SQLite indexing |
 | Android | [`android/`](android/) | Kotlin and Jetpack Compose app with SQLite full-text search and Media3 playback |
 
+## Android search preview
+
+The screenshot shows three matches for `demo` in a fictional conversation.
+
+<img src="docs/android-search-demo.png" width="360" alt="TeleArchive Android showing the search results for demo in a synthetic Telegram conversation">
+
 ## Downloads
 
 | Platform | Version | Download |
