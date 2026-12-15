@@ -1,0 +1,15 @@
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+/windows/bin/
+/windows/media-tools/ffmpeg.exe
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.sqlite
+*.sqlite3
+*.db
+result.json
